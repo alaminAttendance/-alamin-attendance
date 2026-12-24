@@ -1,0 +1,10 @@
+{
+  "name": "alamin-attendance",
+  "version": "4.0.0",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@netlify/functions": "^7.1.1",
+    "@supabase/supabase-js": "^2.121.0"
+  }
+}
